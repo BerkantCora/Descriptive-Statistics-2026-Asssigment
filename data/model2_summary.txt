@@ -1,0 +1,36 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                  sleep   R-squared:                       0.138
+Model:                            OLS   Adj. R-squared:                  0.125
+Method:                 Least Squares   F-statistic:                     11.11
+Date:                Thu, 11 Jun 2026   Prob (F-statistic):           1.02e-17
+Time:                        10:18:22   Log-Likelihood:                -5253.2
+No. Observations:                 706   AIC:                         1.053e+04
+Df Residuals:                     695   BIC:                         1.058e+04
+Df Model:                          10                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const       3766.0872    239.545     15.722      0.000    3295.768    4236.406
+totwrk        -0.1647      0.018     -9.016      0.000      -0.201      -0.129
+educ          -7.3090      6.089     -1.200      0.230     -19.265       4.647
+age           -5.7050     11.439     -0.499      0.618     -28.165      16.755
+agesq          0.0924      0.136      0.679      0.497      -0.175       0.360
+male          88.9978     35.075      2.537      0.011      20.132     157.864
+marr          39.2036     42.594      0.920      0.358     -44.424     122.832
+yngkid       -17.3455     50.582     -0.343      0.732    -116.657      81.966
+gdhlth       -75.1151     52.958     -1.418      0.157    -179.092      28.861
+south        100.0076     41.832      2.391      0.017      17.876     182.139
+smsa         -45.5231     33.500     -1.359      0.175    -111.297      20.251
+==============================================================================
+Omnibus:                       68.352   Durbin-Watson:                   1.942
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              190.089
+Skew:                          -0.483   Prob(JB):                     5.28e-42
+Kurtosis:                       5.351   Cond. No.                     4.35e+04
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 4.35e+04. This might indicate that there are
+strong multicollinearity or other numerical problems.
